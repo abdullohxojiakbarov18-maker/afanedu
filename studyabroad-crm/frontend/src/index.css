@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply font-sans bg-m3-surfaceVariant text-m3-text;
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-m3-borderLight;
+  }
+
+  option {
+    background-color: #111827;
+    color: #f1f5f9;
+  }
+}
+
+@layer components {
+  .m3-card {
+    @apply bg-m3-surface rounded-2xl border border-m3-border/70 shadow-m3-1;
+  }
+
+  .m3-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-m3-primary px-5 py-2.5 text-sm font-semibold text-[#061224] transition hover:bg-[#70B0FF] disabled:opacity-50 disabled:cursor-not-allowed shadow-sm;
+  }
+
+  .m3-btn-tonal {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-m3-primaryContainer px-4 py-2 text-sm font-medium text-m3-onPrimaryContainer border border-m3-primary/25 transition hover:bg-[#1E3A6E] disabled:opacity-50;
+  }
+
+  .m3-btn-outlined {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-m3-border bg-m3-surface px-4 py-2 text-sm font-medium text-m3-text transition hover:bg-m3-surfaceContainer disabled:opacity-50;
+  }
+
+  .m3-input {
+    @apply w-full rounded-xl border border-m3-border bg-[#0F172A] px-3.5 py-2.5 text-sm text-m3-text placeholder:text-m3-textMuted focus:border-m3-primary focus:outline-none focus:ring-2 focus:ring-m3-primary/20 transition;
+  }
+
+  .m3-label {
+    @apply block text-xs font-medium text-m3-textSecondary mb-1.5;
+  }
+}
+
+/* Smooth dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

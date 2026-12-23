@@ -1,0 +1,13 @@
+{
+  "name": "studyabroad-crm-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StudyAbroad CRM & Portal — single command launcher on http://localhost:5000",
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "seed": "node backend/src/seed/seedData.js"
+  }
+}
+

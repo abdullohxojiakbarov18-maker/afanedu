@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#F8F9FA"/>
+  <rect x="34" y="34" width="832" height="552" rx="18" fill="#FFFFFF" stroke="#DADCE0" stroke-width="2"/>
+  <rect x="34" y="34" width="832" height="110" rx="18" fill="#1A73E8"/>
+  <rect x="34" y="114" width="832" height="30" fill="#1A73E8"/>
+  <text x="72" y="88" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#E8F0FE" letter-spacing="2">AFAN&amp;Aboard CRM &amp; PORTAL • OFFICIAL RECORD</text>
+  <text x="72" y="122" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">State Education License</text>
+  <text x="72" y="210" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600" fill="#202124">Ministry of Higher Education, Science and Innovations</text>
+  <text x="72" y="248" font-family="Inter, Arial, sans-serif" font-size="15" fill="#5F6368">Category: License   |   Document Ref: LIC-UZ-2026-0491</text>
+  <line x1="72" y1="278" x2="828" y2="278" stroke="#E8EAED" stroke-width="2"/>
+  <rect x="72" y="308" width="520" height="16" rx="8" fill="#E8EAED"/>
+  <rect x="72" y="340" width="720" height="14" rx="7" fill="#F1F3F4"/>
+  <rect x="72" y="368" width="680" height="14" rx="7" fill="#F1F3F4"/>
+  <rect x="72" y="396" width="620" height="14" rx="7" fill="#F1F3F4"/>
+  <rect x="72" y="424" width="500" height="14" rx="7" fill="#F1F3F4"/>
+  <circle cx="740" cy="465" r="56" fill="none" stroke="#1A73E8" stroke-width="4" stroke-dasharray="6,4"/>
+  <text x="740" y="460" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A73E8" text-anchor="middle">VERIFIED</text>
+  <text x="740" y="480" font-family="Inter, Arial, sans-serif" font-size="11" fill="#5F6368" text-anchor="middle">2026–2028</text>
+  <text x="72" y="518" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#3C4043">Authorized Signatory: Director, AFAN&amp;Aboard Education Center</text>
+  <text x="72" y="544" font-family="Inter, Arial, sans-serif" font-size="12" fill="#80868B">Tashkent, Republic of Uzbekistan • Sample Demo Document for Presentation</text>
+</svg>

@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: afan-aboard-crm
+    runtime: node
+    plan: free
+    buildCommand: npm --prefix studyabroad-crm/backend install && npm --prefix studyabroad-crm/frontend install && npm --prefix studyabroad-crm/frontend run build
+    startCommand: node studyabroad-crm/backend/src/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: ADMIN_TELEGRAM_CHAT_ID
+        sync: false
+      - key: MINI_APP_URL
+        sync: false
+

@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+studyabroad-crm/backend/node_modules/
+studyabroad-crm/frontend/node_modules/
+
+# Environment secrets (NEVER commit real tokens!)
+.env
+studyabroad-crm/backend/.env
+studyabroad-crm/frontend/.env
+
+# Build outputs
+dist/
+studyabroad-crm/frontend/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Runtime temp files
+*.tmp
