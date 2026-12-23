@@ -170,7 +170,7 @@ function isTokenConfigured(token) {
   return true;
 }
 
-function initTelegramBot() {
+function initTelegramBot(expressApp = null) {
   if (!isTokenConfigured(env.TELEGRAM_BOT_TOKEN)) {
     console.log('[Bot] TELEGRAM_BOT_TOKEN not provided. Bot disabled. Server running normally.');
     return null;
@@ -732,14 +732,30 @@ function initTelegramBot() {
       return ctx.editMessageReplyMarkup(undefined).catch(() => {});
     });
 
-    bot
-      .launch()
-      .then(() => {
-        console.log('[Bot] AFAN&Aboard Telegram bot launched with all 11 commands!');
-      })
-      .catch((err) => {
-        console.warn('[Bot] Bot polling failed (server continues running normally):', err.message);
-      });
+    const publicBaseUrl = (process.env.RENDER_EXTERNAL_URL || process.env.PUBLIC_URL || '').trim().replace(/\/$/, '');
+    const webhookPath = '/api/telegram/webhook';
+
+    if (expressApp && publicBaseUrl.startsWith('https://')) {
+      expressApp.use(bot.webhookCallback(webhookPath));
+      bot.telegram
+        .setWebhook(`${publicBaseUrl}${webhookPath}`)
+        .then(() => {
+          console.log(`[Bot] AFAN&Aboard Telegram bot active 24/7 via webhook: ${publicBaseUrl}${webhookPath}`);
+        })
+        .catch((err) => {
+          console.warn('[Bot] Webhook setup failed, falling back to polling:', err.message);
+          bot.launch().catch(() => {});
+        });
+    } else {
+      bot
+        .launch()
+        .then(() => {
+          console.log('[Bot] AFAN&Aboard Telegram bot launched with all 11 commands (polling mode)!');
+        })
+        .catch((err) => {
+          console.warn('[Bot] Bot polling failed (server continues running normally):', err.message);
+        });
+    }
 
     botInstance = bot;
     process.once('SIGINT', () => bot.stop('SIGINT'));

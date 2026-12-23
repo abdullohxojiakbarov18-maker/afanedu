@@ -255,7 +255,7 @@ async function bootstrap() {
 
   app.listen(env.PORT, () => {
     console.log(`[Server] StudyAbroad CRM API running at http://localhost:${env.PORT}`);
-    initTelegramBot();
+    initTelegramBot(app);
   });
 }
 
