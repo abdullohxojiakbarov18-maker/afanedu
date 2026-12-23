@@ -180,7 +180,13 @@ function initTelegramBot(expressApp = null) {
     const bot = new Telegraf(env.TELEGRAM_BOT_TOKEN);
     bot.use(session());
 
-    const miniAppUrl = env.MINI_APP_URL && env.MINI_APP_URL.startsWith('https://') ? env.MINI_APP_URL : null;
+    const publicBaseUrl = (process.env.RENDER_EXTERNAL_URL || process.env.PUBLIC_URL || '').trim().replace(/\/$/, '');
+    const miniAppUrl =
+      env.MINI_APP_URL && env.MINI_APP_URL.startsWith('https://')
+        ? env.MINI_APP_URL
+        : publicBaseUrl.startsWith('https://')
+        ? `${publicBaseUrl}/mini`
+        : null;
 
     const menuRows = [
       ...(miniAppUrl ? [[Markup.button.webApp('📱 AFAN&Aboard Mini Sayt', miniAppUrl)]] : []),
@@ -335,7 +341,7 @@ function initTelegramBot(expressApp = null) {
           '📍 Manzil: Toshkent sh., Amir Temur shoh ko‘chasi 107B',
           '☎️ Telefon: `+998 71 200-00-00`',
           '📧 Email: `info@afanaboard.uz`',
-          '🌐 Sayt: http://localhost:5000',
+          `🌐 Sayt: ${publicBaseUrl || 'https://afan-aboard.onrender.com'}`,
           '🕒 Ish vaqti: Dush–Shanba, 09:00–19:00',
         ].join('\n'),
         { parse_mode: 'Markdown' }
@@ -732,7 +738,6 @@ function initTelegramBot(expressApp = null) {
       return ctx.editMessageReplyMarkup(undefined).catch(() => {});
     });
 
-    const publicBaseUrl = (process.env.RENDER_EXTERNAL_URL || process.env.PUBLIC_URL || '').trim().replace(/\/$/, '');
     const webhookPath = '/api/telegram/webhook';
 
     if (expressApp && publicBaseUrl.startsWith('https://')) {
