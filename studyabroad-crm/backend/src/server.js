@@ -220,6 +220,9 @@ app.use('/api/programs', programsRoutes);
 app.use('/api/company-docs', companyDocsRoutes);
 app.use('/api/applications', applicationsRoutes);
 
+// Mount Telegram Bot webhook before SPA fallback & 404 handler (polling fallback runs locally)
+initTelegramBot(app);
+
 // Serve built React frontend directly on port 5000
 const frontendDistDir = path.resolve(__dirname, '../../frontend/dist');
 if (fs.existsSync(frontendDistDir)) {
@@ -254,8 +257,7 @@ async function bootstrap() {
   }
 
   app.listen(env.PORT, () => {
-    console.log(`[Server] StudyAbroad CRM API running at http://localhost:${env.PORT}`);
-    initTelegramBot(app);
+    console.log(`[Server] AFAN&Aboard CRM API running at http://localhost:${env.PORT}`);
   });
 }
 
