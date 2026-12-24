@@ -136,14 +136,14 @@ async function generateSeedData() {
   await ensureUploadsDirs();
   const rand = createRng(20261223);
 
-  const adminPasswordHash = await bcrypt.hash('Admin123!', 10);
+  const adminPasswordHash = await bcrypt.hash('admin123!', 10);
   const teacherPasswordHash = await bcrypt.hash('Teacher123!', 10);
 
   const users = [
     {
       id: 1,
       name: 'Abdulloh Karimov (Admin)',
-      email: 'admin@studyabroad.uz',
+      email: 'admin&afan',
       passwordHash: adminPasswordHash,
       role: 'admin',
       teacherId: null,

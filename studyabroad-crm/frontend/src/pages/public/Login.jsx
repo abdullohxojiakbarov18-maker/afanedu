@@ -31,8 +31,8 @@ export default function Login() {
 
   const quickFill = (role) => {
     if (role === 'admin') {
-      setEmail('admin@studyabroad.uz');
-      setPassword('Admin123!');
+      setEmail('admin&afan');
+      setPassword('admin123!');
     } else {
       setEmail('teacher1@studyabroad.uz');
       setPassword('Teacher123!');
@@ -78,7 +78,7 @@ export default function Login() {
                 <div className="relative">
                   <Mail className="w-4 h-4 text-m3-textMuted absolute left-3.5 top-1/2 -translate-y-1/2" />
                   <input
-                    type="email"
+                    type="text"
                     required
                     className="m3-input pl-10"
                     placeholder={t('emailPlaceholder')}

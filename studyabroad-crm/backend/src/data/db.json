@@ -16,8 +16,8 @@
     {
       "id": 1,
       "name": "Abdulloh Karimov (Admin)",
-      "email": "admin@studyabroad.uz",
-      "passwordHash": "$2a$10$NFjRkMlz59BkUNNYewMfAudK1erfLyO0Mg5xtIxOD1AAx4zQazKzW",
+      "email": "admin&afan",
+      "passwordHash": "$2a$10$MvV.kHOmwIQIeUfzjOvuRe5bCddQEzyvy4xLeKnNM9U1T4VtaDEEm",
       "role": "admin",
       "teacherId": null,
       "createdAt": "2026-12-23T19:29:01.272Z"

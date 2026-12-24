@@ -10,7 +10,7 @@ const { validate } = require('../middlewares/validate');
 const router = express.Router();
 
 const loginSchema = z.object({
-  email: z.string().email('Please enter a valid email address.'),
+  email: z.string().min(2, 'Please enter your login or email address.'),
   password: z.string().min(4, 'Password is required.'),
 });
 
