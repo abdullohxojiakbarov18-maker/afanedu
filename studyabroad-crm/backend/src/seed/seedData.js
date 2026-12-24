@@ -137,13 +137,13 @@ async function generateSeedData() {
   const rand = createRng(20261223);
 
   const adminPasswordHash = await bcrypt.hash('admin123!', 10);
-  const teacherPasswordHash = await bcrypt.hash('Teacher123!', 10);
+  const teacherPasswordHash = await bcrypt.hash('teacher123!', 10);
 
   const users = [
     {
       id: 1,
       name: 'Abdulloh Karimov (Admin)',
-      email: 'admin&afan',
+      email: 'admin&afan@gmail.com',
       passwordHash: adminPasswordHash,
       role: 'admin',
       teacherId: null,
@@ -156,7 +156,7 @@ async function generateSeedData() {
     const id = idx + 1;
     const prefix = PHONE_PREFIXES[idx % PHONE_PREFIXES.length];
     const phone = `+998 ${prefix} 000-${String(10 + idx).padStart(2, '0')}-${String(20 + idx * 3).padStart(2, '0')}`;
-    const email = `teacher${id}@studyabroad.uz`;
+    const email = id === 1 ? 'teacher&afan@gmail.com' : `teacher${id}@studyabroad.uz`;
     const color = AVATAR_COLORS[idx % AVATAR_COLORS.length];
 
     users.push({

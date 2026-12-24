@@ -16,8 +16,8 @@
     {
       "id": 1,
       "name": "Abdulloh Karimov (Admin)",
-      "email": "admin&afan",
-      "passwordHash": "$2a$10$MvV.kHOmwIQIeUfzjOvuRe5bCddQEzyvy4xLeKnNM9U1T4VtaDEEm",
+      "email": "admin&afan@gmail.com",
+      "passwordHash": "$2a$10$fED3dwtxHgt9xyNU4tNx2u3s.HQhTkl3BpOjjFQftJy0t3KtlQh2e",
       "role": "admin",
       "teacherId": null,
       "createdAt": "2026-12-23T19:29:01.272Z"
@@ -25,8 +25,8 @@
     {
       "id": 2,
       "name": "Sardor Karimov",
-      "email": "teacher1@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "email": "teacher&afan@gmail.com",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 1,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -35,7 +35,7 @@
       "id": 3,
       "name": "Nilufar Rahimova",
       "email": "teacher2@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 2,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -44,7 +44,7 @@
       "id": 4,
       "name": "Bekzod Toshmatov",
       "email": "teacher3@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 3,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -53,7 +53,7 @@
       "id": 5,
       "name": "Malika Yusupova",
       "email": "teacher4@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 4,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -62,7 +62,7 @@
       "id": 6,
       "name": "Ulugbek Abdullaev",
       "email": "teacher5@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 5,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -71,7 +71,7 @@
       "id": 7,
       "name": "Dilnoza Nazarova",
       "email": "teacher6@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 6,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -80,7 +80,7 @@
       "id": 8,
       "name": "Jasurbek Ismoilov",
       "email": "teacher7@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 7,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -89,7 +89,7 @@
       "id": 9,
       "name": "Sevara Salimova",
       "email": "teacher8@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 8,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -98,7 +98,7 @@
       "id": 10,
       "name": "Farrukh Khasanov",
       "email": "teacher9@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 9,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -107,7 +107,7 @@
       "id": 11,
       "name": "Shahnoza Alimova",
       "email": "teacher10@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 10,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -116,7 +116,7 @@
       "id": 12,
       "name": "Otabek Mirzaev",
       "email": "teacher11@studyabroad.uz",
-      "passwordHash": "$2a$10$.XxIHm.g6fVLYPcBw5/D9ub3LDFCf1wnI/pQWF2dNufiEE9l4flV.",
+      "passwordHash": "$2a$10$JY8TWk7fuRUmp1nNHtHeXOuC8pNLhsln5pcN1jZ33c/92EtFcULu.",
       "role": "teacher",
       "teacherId": 11,
       "createdAt": "2026-12-23T19:29:01.274Z"
@@ -128,7 +128,7 @@
       "firstName": "Sardor",
       "lastName": "Karimov",
       "fullName": "Sardor Karimov",
-      "email": "teacher1@studyabroad.uz",
+      "email": "teacher&afan@gmail.com",
       "phone": "+998 90 000-10-20",
       "specialty": "GKS",
       "language": "Korean",

@@ -31,11 +31,11 @@ export default function Login() {
 
   const quickFill = (role) => {
     if (role === 'admin') {
-      setEmail('admin&afan');
+      setEmail('admin&afan@gmail.com');
       setPassword('admin123!');
     } else {
-      setEmail('teacher1@studyabroad.uz');
-      setPassword('Teacher123!');
+      setEmail('teacher&afan@gmail.com');
+      setPassword('teacher123!');
     }
     setError('');
   };
