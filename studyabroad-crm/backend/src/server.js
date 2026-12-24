@@ -26,6 +26,9 @@ const applicationsRoutes = require('./routes/applications');
 
 const app = express();
 
+// Trust Render/Cloudflare reverse proxy so rate-limiting uses the real client IP
+app.set('trust proxy', 1);
+
 // 1. Security headers (allow cross-origin images/PDFs and inline SVG data URLs for SPA served on port 5000)
 app.use(
   helmet({
@@ -34,16 +37,32 @@ app.use(
   })
 );
 
-// 2. CORS configured for React frontend with credentials
+// 2. CORS configured for local dev + Render production origin (24/7) with credentials
+const allowedOrigins = new Set(
+  [
+    env.FRONTEND_URL,
+    process.env.RENDER_EXTERNAL_URL,
+    process.env.PUBLIC_URL,
+    'https://afan-aboard.onrender.com',
+    'http://localhost:5000',
+    'http://127.0.0.1:5000',
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+  ]
+    .filter(Boolean)
+    .map((u) => u.replace(/\/$/, ''))
+);
+
 app.use(
   cors({
-    origin: [
-      env.FRONTEND_URL,
-      'http://localhost:5000',
-      'http://127.0.0.1:5000',
-      'http://localhost:5173',
-      'http://127.0.0.1:5173',
-    ],
+    origin: (origin, callback) => {
+      if (!origin) return callback(null, true);
+      const cleanOrigin = origin.replace(/\/$/, '');
+      if (allowedOrigins.has(cleanOrigin) || cleanOrigin.endsWith('.onrender.com')) {
+        return callback(null, true);
+      }
+      return callback(null, false);
+    },
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
